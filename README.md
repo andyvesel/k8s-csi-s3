@@ -36,6 +36,9 @@ stringData:
   secretAccessKey: <YOUR_SECRET_ACCESS_KEY>
   # For AWS set it to "https://s3.<region>.amazonaws.com", for example https://s3.eu-central-1.amazonaws.com
   endpoint: https://storage.yandexcloud.net
+  # For KZ region set the endpoint to
+  # endpoint: https://storage.yandexcloud.kz
+
   # For AWS set it to AWS region
   #region: ""
 ```
